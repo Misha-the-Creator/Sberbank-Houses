@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CatBoost
+catboost_info/
+
+# Img
+*.png
+
+# csv
+*.csv
+*.txt
